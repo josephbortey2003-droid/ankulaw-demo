@@ -9,12 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Corporate demo. Brand from THEIR logo + old site (archived Jan 2026): maroon #76050b "A" and wordmark, gold scales,
+/* Palette re-based on the LOGO itself (user note): wine-maroon #79312d leads, champagne gold #ceb37a, slate #7f89a1 only for small text; navy from the old site CSS removed. Corporate demo. Brand from THEIR logo + old site (archived Jan 2026): maroon #76050b "A" and wordmark, gold scales,
    navy #001a57 headings, slate tagline. Calm, editorial, no gimmicks. Photos: only the firm's own (logo, managing
    partner portrait from their banner); no stock images presented as theirs. Light theme only. */
 :root {
-  --maroon: #76050b; --maroon-deep: #4f0307; --navy: #001a57; --navy-deep: #00113a; --gold: #c6a15b; --gold-soft: #f3ead9;
-  --ivory: #fbf9f5; --paper: #fff; --ink: #1a1f2e; --mute: #5c6375; --line: #e6e1d6; --slate: #4d5a75;
+  --maroon: #79312d; --maroon-deep: #5a211e; --navy: #4a1c19; --navy-deep: #2e110f; --gold: #ceb37a; --gold-soft: #f6efe0;
+  --ivory: #fbf8f3; --paper: #fff; --ink: #2a2220; --mute: #646b7d; --line: #e9e0d3; --slate: #6e7891;
   --serif: "Cormorant Garamond", Georgia, serif; --sans: "Inter", "Segoe UI", system-ui, sans-serif;
   color-scheme: light;
 }
@@ -26,12 +26,12 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .wrap { max-width: 1180px; margin: 0 auto; padding-left: max(22px, env(safe-area-inset-left, 0px)); padding-right: max(22px, env(safe-area-inset-right, 0px)); }
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; color: var(--navy); letter-spacing: -.005em; }
-.demo { background: var(--navy-deep); color: #c9d3ea; font-size: 12.5px; text-align: center; padding: 7px 12px; }
+.demo { background: var(--navy-deep); color: #ead9cf; font-size: 12.5px; text-align: center; padding: 7px 12px; }
 
 .utility { background: var(--maroon); color: #f6e4e5; font-size: 13.5px; }
 .utility .wrap { display: flex; justify-content: space-between; gap: 16px; padding-block: 8px; flex-wrap: wrap; }
 .utility a { text-decoration: none; } .utility a:hover { color: #fff; }
-header.top { position: sticky; top: 0; z-index: 30; background: rgba(251,249,245,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header.top { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.98); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 12px; }
 .logo img { width: 280px; height: auto; }
 .top nav { display: flex; gap: 28px; font-weight: 500; font-size: 15px; }
@@ -46,15 +46,16 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
 .btn.gold:hover { background: #b38c45; border-color: #b38c45; }
 
 /* hero */
-.hero { position: relative; background: var(--navy); color: #dfe5f3; overflow: hidden; }
+.hero { position: relative; background: radial-gradient(ellipse at 85% 30%, #6a2723 0%, var(--navy) 55%, var(--navy-deep) 100%); color: #f1e6de; overflow: hidden; }
 .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 60px; align-items: center; padding-block: 96px 104px; position: relative; z-index: 1; }
 .hero .grid-lines { position: absolute; inset: 0; opacity: .12; background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(90deg, transparent, #000 60%); }
-.eyebrow { display: inline-flex; align-items: center; gap: 12px; font: 600 12.5px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; font: 600 12.5px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #a8864a; margin: 0 0 18px; }
 .eyebrow::before { content: ""; width: 36px; height: 1px; background: var(--gold); }
 .hero h1 { color: #fff; font-size: clamp(46px, 6vw, 84px); line-height: 1.02; margin: 0 0 22px; font-weight: 600; }
 .hero h1 em { color: var(--gold); font-style: italic; font-weight: 500; }
-.hero p.lead { font-size: 19px; max-width: 50ch; margin: 0 0 32px; color: #c9d3ea; }
+.hero p.lead { font-size: 19px; max-width: 50ch; margin: 0 0 32px; color: #e8d8cd; }
 .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .eyebrow, .contact .eyebrow { color: var(--gold); }
 .hero .btn.line { color: #fff; border-color: rgba(255,255,255,.6); }
 .hero .btn.line:hover { background: #fff; color: var(--navy); }
 .seal { justify-self: center; position: relative; width: min(380px, 80vw); aspect-ratio: 1; }
@@ -82,10 +83,10 @@ h2 em { color: var(--maroon); font-style: italic; font-weight: 500; }
 .practice h3 { font-size: 25px; line-height: 1.15; margin: 14px 0 10px; }
 .practice p { margin: 0; font-size: 15px; color: var(--mute); }
 .practice article.key { background: var(--maroon); grid-column: span 2; }
-.practice article.key h3 { color: #fff; font-size: 32px; } .practice article.key p { color: #f1d9da; font-size: 16px; } .practice article.key .n { color: var(--gold); }
+.practice article.key h3 { color: #fff; font-size: 32px; } .practice article.key p { color: #f3ddd6; font-size: 16px; } .practice article.key .n { color: var(--gold); }
 .practice article.key:hover { background: var(--maroon-deep); }
 .chiprow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-.chiprow span { border: 1px solid rgba(198,161,91,.6); color: #f6e7c8; padding: 6px 12px; font-size: 13px; }
+.chiprow span { border: 1px solid rgba(206,179,122,.6); color: #f6e7c8; padding: 6px 12px; font-size: 13px; }
 
 /* ip band */
 .ip { background: var(--gold-soft); }
@@ -99,33 +100,36 @@ h2 em { color: var(--maroon); font-style: italic; font-weight: 500; }
 .card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--maroon); }
 .card h3 { font-size: 30px; margin: 6px 0 10px; }
 .card p { color: var(--mute); margin: 0 0 18px; }
+.card.book { display: grid; grid-template-columns: 130px 1fr; gap: 24px; align-items: center; }
+.card.book img { width: 130px; height: auto; box-shadow: 0 14px 30px rgba(74,28,25,.28); }
+@media (max-width: 520px) { .card.book { grid-template-columns: 1fr; } }
 .tagsm { font: 600 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
 
 /* partner */
 .partner .wrap { display: grid; grid-template-columns: 340px 1fr; gap: 60px; align-items: center; }
 .portrait { position: relative; }
-.portrait img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 10px solid var(--paper); box-shadow: 0 0 0 1px var(--line), 0 30px 60px rgba(0,26,87,.15); }
+.portrait img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 10px solid var(--paper); box-shadow: 0 0 0 1px var(--line), 0 30px 60px rgba(74,28,25,.18); }
 .portrait::after { content: ""; position: absolute; inset: -18px; border: 1px solid var(--gold); border-radius: 50%; }
 .partner blockquote { margin: 22px 0 26px; font: italic 500 26px/1.4 var(--serif); color: var(--navy); border-left: 2px solid var(--gold); padding-left: 22px; }
 .roles { display: flex; flex-wrap: wrap; gap: 8px; }
-.roles span { background: var(--paper); border: 1px solid var(--line); padding: 7px 13px; font-size: 14px; color: var(--navy); }
+.roles span { background: var(--paper); border: 1px solid var(--line); padding: 7px 13px; font-size: 14px; color: var(--slate); }
 
 /* insights */
 .insights { background: var(--paper); border-top: 1px solid var(--line); }
 .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--navy); }
 .posts article { padding: 26px 26px 26px 0; border-bottom: 1px solid var(--line); }
 .posts article + article { padding-left: 26px; border-left: 1px solid var(--line); }
-.posts small { color: var(--maroon); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+.posts small { color: var(--slate); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
 .posts h3 { font-size: 23px; line-height: 1.25; margin: 10px 0 0; }
 
 /* contact */
-.contact { background: var(--navy); color: #dfe5f3; }
+.contact { background: var(--navy); color: #f1e6de; }
 .contact .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; }
 .contact h2 { color: #fff; } .contact h2 em { color: var(--gold); }
 .contact dl { display: grid; gap: 18px; margin: 30px 0 0; }
 .contact dt { font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
 .contact dd { margin: 0; font-size: 17px; }
-.contact dd a { text-decoration: none; border-bottom: 1px solid rgba(198,161,91,.5); }
+.contact dd a { text-decoration: none; border-bottom: 1px solid rgba(206,179,122,.5); }
 form.consult { background: var(--paper); color: var(--ink); padding: 34px; display: grid; gap: 14px; }
 form.consult h3 { font-size: 30px; margin: 0 0 4px; }
 form.consult label { display: grid; gap: 6px; font-weight: 600; font-size: 14px; color: var(--navy); }
@@ -133,7 +137,7 @@ form.consult input, form.consult select, form.consult textarea { font: 400 16px/
 form.consult input:focus, form.consult select:focus, form.consult textarea:focus { outline: none; border-color: var(--navy); }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .fine { font-size: 13px; color: var(--mute); margin: 0; }
-footer { background: var(--navy-deep); color: #9fabc6; font-size: 14px; padding-block: 34px 90px; }
+footer { background: var(--navy-deep); color: #d9c4b8; font-size: 14px; padding-block: 34px 90px; }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
 footer img { width: 220px; background: #fff; padding: 10px 14px; }
 .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: none; gap: 8px; padding: 10px max(14px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px)); background: rgba(251,249,245,.96); border-top: 1px solid var(--line); }
@@ -186,14 +190,14 @@ footer img { width: 220px; background: #fff; padding: 10px 14px; }
     <div class="seal rv" aria-hidden="true">
       <svg viewBox="0 0 400 400">
         <defs><path id="c" d="M200 200 m-160 0 a160 160 0 1 1 320 0 a160 160 0 1 1 -320 0"/></defs>
-        <circle cx="200" cy="200" r="190" fill="none" stroke="#c6a15b" stroke-opacity=".5"/>
-        <circle cx="200" cy="200" r="130" fill="#00113a" stroke="#c6a15b" stroke-width="1.5"/>
-        <g class="ring"><text font-family="Inter, Arial" font-size="15" font-weight="600" letter-spacing="7.5" fill="#c6a15b"><textPath href="#c">INTELLECTUAL PROPERTY · CORPORATE · ENERGY · LITIGATION · </textPath></text></g>
-        <path d="M200 112 L152 262 H170 L200 165 L230 262 H248 Z" fill="#9a1c22"/>
-        <path d="M200 112 L230 262 H248 Z" fill="#c6a15b" opacity=".9"/>
-        <path d="M140 170 H260" stroke="#c6a15b" stroke-width="3"/>
-        <path d="M150 172 l-14 34 h28 z M250 172 l-14 34 h28 z" fill="none" stroke="#c6a15b" stroke-width="2.5"/>
-        <path d="M136 206 q14 10 28 0 M236 206 q14 10 28 0" fill="none" stroke="#c6a15b" stroke-width="3"/>
+        <circle cx="200" cy="200" r="190" fill="none" stroke="#ceb37a" stroke-opacity=".5"/>
+        <circle cx="200" cy="200" r="130" fill="#2e110f" stroke="#ceb37a" stroke-width="1.5"/>
+        <g class="ring"><text font-family="Inter, Arial" font-size="15" font-weight="600" letter-spacing="7.5" fill="#ceb37a"><textPath href="#c">INTELLECTUAL PROPERTY · CORPORATE · ENERGY · LITIGATION · </textPath></text></g>
+        <path d="M200 112 L152 262 H170 L200 165 L230 262 H248 Z" fill="#a8453e"/>
+        <path d="M200 112 L230 262 H248 Z" fill="#ceb37a" opacity=".9"/>
+        <path d="M140 170 H260" stroke="#ceb37a" stroke-width="3"/>
+        <path d="M150 172 l-14 34 h28 z M250 172 l-14 34 h28 z" fill="none" stroke="#ceb37a" stroke-width="2.5"/>
+        <path d="M136 206 q14 10 28 0 M236 206 q14 10 28 0" fill="none" stroke="#ceb37a" stroke-width="3"/>
         <text x="200" y="300" text-anchor="middle" font-family="Cormorant Garamond, Georgia" font-size="22" font-weight="600" fill="#fff" letter-spacing="3">EST. 2011</text>
       </svg>
     </div>
@@ -240,7 +244,7 @@ footer img { width: 220px; background: #fff; padding: 10px 14px; }
     </div>
     <div class="rv" style="display:grid;gap:18px">
       <div class="card"><span class="tagsm">Patent.Assist programme</span><h3>IP consultancy for researchers &amp; SMEs</h3><p>IP policy drafting, compliance with best standards, and strategic guidance on commercialising patented products. Offered at hugely discounted rates for Ghanaian researchers, inventors and SMEs as part of our social responsibility.</p><a class="btn line" href="#contact">Apply for Patent.Assist</a></div>
-      <div class="card"><span class="tagsm">Publication</span><h3>Monetizing Your Creativity &amp; Innovation</h3><p>Our practical guide to turning ideas and inventions into income.</p><a class="btn line" href="#contact">Enquire about the book</a></div>
+      <div class="card book"><img src="img/book.webp" alt="Book cover: Monetizing your Creativity and Innovation, An Introduction to Intellectual Property, by Sarah Norkor Anku" width="272" height="405" loading="lazy"><div><span class="tagsm">Publication</span><h3>Monetizing Your Creativity &amp; Innovation</h3><p><i>An Introduction to Intellectual Property</i>, by Sarah Norkor Anku. A practical guide to turning ideas and inventions into income.</p><a class="btn line" href="#contact">Enquire about the book</a></div></div>
     </div>
   </div>
 </section>
@@ -253,7 +257,7 @@ footer img { width: 220px; background: #fff; padding: 10px 14px; }
       <h2>Ken Stephen Anku</h2>
       <div class="roles"><span>Managing Partner</span><span>Head of Litigation</span><span>Criminal Law</span><span>Natural Resources Law</span></div>
       <blockquote>"We believe that each client is unique and must have legal solutions specially crafted to meet their needs."<br><span style="font:500 13px/1.4 Inter,sans-serif;font-style:normal;color:#5c6375">From our firm overview</span></blockquote>
-      <p class="sub">Our team of lawyers brings over 70 years of combined experience, including landmark cases and work with multinational businesses. Partner profiles, including Sarah Norkor Anku, to be added with the firm.</p>
+      <p class="sub">Our team of lawyers brings over 70 years of combined experience, including landmark cases and work with multinational businesses. Partner profiles, including Sarah Norkor Anku (author of <i>Monetizing Your Creativity &amp; Innovation</i>), to be added with the firm.</p>
     </div>
   </div>
 </section>
@@ -274,7 +278,7 @@ footer img { width: 220px; background: #fff; padding: 10px 14px; }
     <div class="rv">
       <p class="eyebrow">Contact</p>
       <h2>Speak with a <em>lawyer</em>.</h2>
-      <p style="color:#c9d3ea;font-size:18px;margin:0">Tell us briefly what you need. We will get back to you to arrange a consultation.</p>
+      <p style="color:#e8d8cd;font-size:18px;margin:0">Tell us briefly what you need. We will get back to you to arrange a consultation.</p>
       <dl>
         <div><dt>Office</dt><dd>#10 Plateau Street, off Mukose Road<br>(behind Police Training School), Tesano, Accra</dd></div>
         <div><dt>Telephone</dt><dd><a href="tel:+233302266731">030 226 6731</a> · <a href="tel:+233203020311">020 302 0311</a><br><a href="tel:+233244380163">024 438 0163</a> · <a href="tel:+233273346353">027 334 6353</a></dd></div>
