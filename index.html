@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Anku.Anku At-Law | Legal Practitioners &amp; Intellectual Property Consultants, Accra</title>
+<meta name="description" content="Anku.Anku At-Law, Accra. Legal practitioners and intellectual property consultants since 2011: patents and trademarks, corporate and commercial law, M&A, energy, oil and gas, land and litigation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Corporate demo. Brand from THEIR logo + old site (archived Jan 2026): maroon #76050b "A" and wordmark, gold scales,
+   navy #001a57 headings, slate tagline. Calm, editorial, no gimmicks. Photos: only the firm's own (logo, managing
+   partner portrait from their banner); no stock images presented as theirs. Light theme only. */
+:root {
+  --maroon: #76050b; --maroon-deep: #4f0307; --navy: #001a57; --navy-deep: #00113a; --gold: #c6a15b; --gold-soft: #f3ead9;
+  --ivory: #fbf9f5; --paper: #fff; --ink: #1a1f2e; --mute: #5c6375; --line: #e6e1d6; --slate: #4d5a75;
+  --serif: "Cormorant Garamond", Georgia, serif; --sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font: 400 16.5px/1.7 var(--sans); overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(22px, env(safe-area-inset-left, 0px)); padding-right: max(22px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; color: var(--navy); letter-spacing: -.005em; }
+.demo { background: var(--navy-deep); color: #c9d3ea; font-size: 12.5px; text-align: center; padding: 7px 12px; }
+
+.utility { background: var(--maroon); color: #f6e4e5; font-size: 13.5px; }
+.utility .wrap { display: flex; justify-content: space-between; gap: 16px; padding-block: 8px; flex-wrap: wrap; }
+.utility a { text-decoration: none; } .utility a:hover { color: #fff; }
+header.top { position: sticky; top: 0; z-index: 30; background: rgba(251,249,245,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 12px; }
+.logo img { width: 280px; height: auto; }
+.top nav { display: flex; gap: 28px; font-weight: 500; font-size: 15px; }
+.top nav a { text-decoration: none; color: var(--navy); position: relative; }
+.top nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -6px; height: 2px; background: var(--gold); transition: right .25s; }
+.top nav a:hover::after { right: 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 600 15px/1 var(--sans); padding: 15px 24px; border: 1.5px solid var(--maroon); background: var(--maroon); color: #fff; text-decoration: none; cursor: pointer; transition: background .2s, color .2s, border-color .2s; border-radius: 2px; }
+.btn:hover { background: var(--maroon-deep); border-color: var(--maroon-deep); }
+.btn.line { background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn.line:hover { background: var(--navy); color: #fff; }
+.btn.gold { background: var(--gold); border-color: var(--gold); color: var(--navy-deep); }
+.btn.gold:hover { background: #b38c45; border-color: #b38c45; }
+
+/* hero */
+.hero { position: relative; background: var(--navy); color: #dfe5f3; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 60px; align-items: center; padding-block: 96px 104px; position: relative; z-index: 1; }
+.hero .grid-lines { position: absolute; inset: 0; opacity: .12; background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(90deg, transparent, #000 60%); }
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; font: 600 12.5px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; }
+.eyebrow::before { content: ""; width: 36px; height: 1px; background: var(--gold); }
+.hero h1 { color: #fff; font-size: clamp(46px, 6vw, 84px); line-height: 1.02; margin: 0 0 22px; font-weight: 600; }
+.hero h1 em { color: var(--gold); font-style: italic; font-weight: 500; }
+.hero p.lead { font-size: 19px; max-width: 50ch; margin: 0 0 32px; color: #c9d3ea; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .btn.line { color: #fff; border-color: rgba(255,255,255,.6); }
+.hero .btn.line:hover { background: #fff; color: var(--navy); }
+.seal { justify-self: center; position: relative; width: min(380px, 80vw); aspect-ratio: 1; }
+.seal svg { width: 100%; height: 100%; }
+.seal .ring { animation: turn 60s linear infinite; transform-origin: 50% 50%; }
+@keyframes turn { to { transform: rotate(360deg); } }
+.stats { background: var(--paper); border-bottom: 1px solid var(--line); }
+.stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stats div { padding: 30px 20px; border-right: 1px solid var(--line); }
+.stats div:last-child { border-right: 0; }
+.stats b { display: block; font: 600 44px/1 var(--serif); color: var(--maroon); }
+.stats span { font-size: 14px; color: var(--mute); }
+
+section { padding-block: 100px; }
+h2 { font-size: clamp(38px, 4.6vw, 58px); line-height: 1.05; margin: 0 0 16px; }
+h2 em { color: var(--maroon); font-style: italic; font-weight: 500; }
+.sub { color: var(--mute); font-size: 18px; max-width: 60ch; margin: 0; }
+.head { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; margin-bottom: 48px; }
+
+/* practice */
+.practice { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.practice article { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 30px 26px; background: var(--paper); transition: background .25s; position: relative; }
+.practice article:hover { background: var(--gold-soft); }
+.practice .n { font: 600 14px/1 var(--sans); color: var(--gold); letter-spacing: .1em; }
+.practice h3 { font-size: 25px; line-height: 1.15; margin: 14px 0 10px; }
+.practice p { margin: 0; font-size: 15px; color: var(--mute); }
+.practice article.key { background: var(--maroon); grid-column: span 2; }
+.practice article.key h3 { color: #fff; font-size: 32px; } .practice article.key p { color: #f1d9da; font-size: 16px; } .practice article.key .n { color: var(--gold); }
+.practice article.key:hover { background: var(--maroon-deep); }
+.chiprow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.chiprow span { border: 1px solid rgba(198,161,91,.6); color: #f6e7c8; padding: 6px 12px; font-size: 13px; }
+
+/* ip band */
+.ip { background: var(--gold-soft); }
+.ip .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.steps { counter-reset: s; display: grid; gap: 14px; margin: 26px 0 30px; padding: 0; list-style: none; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: start; }
+.steps li::before { content: counter(s, decimal-leading-zero); font: 600 26px/1 var(--serif); color: var(--maroon); border-top: 2px solid var(--maroon); padding-top: 8px; }
+.steps b { display: block; color: var(--navy); }
+.steps span { color: var(--mute); font-size: 15px; }
+.card { background: var(--paper); border: 1px solid var(--line); padding: 34px; position: relative; }
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--maroon); }
+.card h3 { font-size: 30px; margin: 6px 0 10px; }
+.card p { color: var(--mute); margin: 0 0 18px; }
+.tagsm { font: 600 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+
+/* partner */
+.partner .wrap { display: grid; grid-template-columns: 340px 1fr; gap: 60px; align-items: center; }
+.portrait { position: relative; }
+.portrait img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 10px solid var(--paper); box-shadow: 0 0 0 1px var(--line), 0 30px 60px rgba(0,26,87,.15); }
+.portrait::after { content: ""; position: absolute; inset: -18px; border: 1px solid var(--gold); border-radius: 50%; }
+.partner blockquote { margin: 22px 0 26px; font: italic 500 26px/1.4 var(--serif); color: var(--navy); border-left: 2px solid var(--gold); padding-left: 22px; }
+.roles { display: flex; flex-wrap: wrap; gap: 8px; }
+.roles span { background: var(--paper); border: 1px solid var(--line); padding: 7px 13px; font-size: 14px; color: var(--navy); }
+
+/* insights */
+.insights { background: var(--paper); border-top: 1px solid var(--line); }
+.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--navy); }
+.posts article { padding: 26px 26px 26px 0; border-bottom: 1px solid var(--line); }
+.posts article + article { padding-left: 26px; border-left: 1px solid var(--line); }
+.posts small { color: var(--maroon); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+.posts h3 { font-size: 23px; line-height: 1.25; margin: 10px 0 0; }
+
+/* contact */
+.contact { background: var(--navy); color: #dfe5f3; }
+.contact .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; }
+.contact h2 { color: #fff; } .contact h2 em { color: var(--gold); }
+.contact dl { display: grid; gap: 18px; margin: 30px 0 0; }
+.contact dt { font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+.contact dd { margin: 0; font-size: 17px; }
+.contact dd a { text-decoration: none; border-bottom: 1px solid rgba(198,161,91,.5); }
+form.consult { background: var(--paper); color: var(--ink); padding: 34px; display: grid; gap: 14px; }
+form.consult h3 { font-size: 30px; margin: 0 0 4px; }
+form.consult label { display: grid; gap: 6px; font-weight: 600; font-size: 14px; color: var(--navy); }
+form.consult input, form.consult select, form.consult textarea { font: 400 16px/1.4 var(--sans); padding: 13px 14px; border: 1px solid var(--line); background: var(--ivory); color: var(--ink); width: 100%; border-radius: 2px; }
+form.consult input:focus, form.consult select:focus, form.consult textarea:focus { outline: none; border-color: var(--navy); }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.fine { font-size: 13px; color: var(--mute); margin: 0; }
+footer { background: var(--navy-deep); color: #9fabc6; font-size: 14px; padding-block: 34px 90px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
+footer img { width: 220px; background: #fff; padding: 10px 14px; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: none; gap: 8px; padding: 10px max(14px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px)); background: rgba(251,249,245,.96); border-top: 1px solid var(--line); }
+.dock .btn { flex: 1; }
+.rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+.rv.in { opacity: 1; transform: none; }
+
+@media (max-width: 1080px) { .practice { grid-template-columns: repeat(2, 1fr); } .top nav { gap: 18px; font-size: 14px; } .logo img { width: 230px; } }
+@media (max-width: 960px) {
+  .hero .wrap, .ip .wrap, .partner .wrap, .contact .wrap, .head { grid-template-columns: 1fr; }
+  .hero .wrap { padding-block: 64px 70px; gap: 30px; } .seal { width: 240px; justify-self: start; }
+  .stats .wrap { grid-template-columns: repeat(2, 1fr); } .stats div:nth-child(2) { border-right: 0; } .stats div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .posts { grid-template-columns: 1fr; } .posts article + article { padding-left: 0; border-left: 0; }
+  .partner .wrap { grid-template-columns: 1fr; } .portrait { max-width: 260px; }
+  .top nav { display: none; }
+}
+@media (max-width: 640px) {
+  section { padding-block: 70px; }
+  .practice { grid-template-columns: 1fr; } .practice article.key { grid-column: auto; }
+  .row2 { grid-template-columns: 1fr; }
+  .utility .wrap span:last-child { display: none; }
+  .logo img { width: 200px; } .top .btn { padding: 12px 14px; font-size: 14px; }
+  .dock { display: flex; }
+  form.consult, .card { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .seal .ring { animation: none; } .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="demo">Demo website prepared for Anku.Anku At-Law. Content taken from your previous website; final details to be confirmed by you.</div>
+<div class="utility"><div class="wrap"><span><a href="tel:+233302266731">030 226 6731</a> · <a href="tel:+233244380163">024 438 0163</a> · <a href="mailto:info@ankuatlaw.com">info@ankuatlaw.com</a></span><span>Tesano, Accra</span></div></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Anku.Anku At-Law home"><img src="img/logo.png" alt="Anku.Anku At-Law, Legal Practitioners and Intellectual Property Consultants" width="900" height="231"></a>
+  <nav aria-label="Sections"><a href="#practice">Practice areas</a><a href="#ip">Patents &amp; trademarks</a><a href="#people">Our people</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Book a consultation</a>
+</div></header>
+
+<div class="hero" id="top">
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Legal practitioners · IP consultants · Since 2011</p>
+      <h1>Protecting what you <em>create</em>, and everything you build.</h1>
+      <p class="lead">Bespoke, business-centred legal advice for companies in Ghana and across Africa, with a specialist practice in patents, trademarks and intellectual property.</p>
+      <div class="ctas"><a class="btn gold" href="#contact">Book a consultation</a><a class="btn line" href="#practice">Our practice areas</a></div>
+    </div>
+    <div class="seal rv" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs><path id="c" d="M200 200 m-160 0 a160 160 0 1 1 320 0 a160 160 0 1 1 -320 0"/></defs>
+        <circle cx="200" cy="200" r="190" fill="none" stroke="#c6a15b" stroke-opacity=".5"/>
+        <circle cx="200" cy="200" r="130" fill="#00113a" stroke="#c6a15b" stroke-width="1.5"/>
+        <g class="ring"><text font-family="Inter, Arial" font-size="15" font-weight="600" letter-spacing="7.5" fill="#c6a15b"><textPath href="#c">INTELLECTUAL PROPERTY · CORPORATE · ENERGY · LITIGATION · </textPath></text></g>
+        <path d="M200 112 L152 262 H170 L200 165 L230 262 H248 Z" fill="#9a1c22"/>
+        <path d="M200 112 L230 262 H248 Z" fill="#c6a15b" opacity=".9"/>
+        <path d="M140 170 H260" stroke="#c6a15b" stroke-width="3"/>
+        <path d="M150 172 l-14 34 h28 z M250 172 l-14 34 h28 z" fill="none" stroke="#c6a15b" stroke-width="2.5"/>
+        <path d="M136 206 q14 10 28 0 M236 206 q14 10 28 0" fill="none" stroke="#c6a15b" stroke-width="3"/>
+        <text x="200" y="300" text-anchor="middle" font-family="Cormorant Garamond, Georgia" font-size="22" font-weight="600" fill="#fff" letter-spacing="3">EST. 2011</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="stats"><div class="wrap">
+  <div class="rv"><b>2011</b><span>Founded in Accra</span></div>
+  <div class="rv"><b>70+</b><span>Years of combined legal experience</span></div>
+  <div class="rv"><b>100+</b><span>Clients across Ghana and Africa</span></div>
+  <div class="rv"><b>IP</b><span>Patent &amp; trademark attorneys and agents</span></div>
+</div></div>
+
+<section id="practice">
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Practice areas</p><h2>Counsel built around <em>your</em> business.</h2></div><p class="sub">We spend time understanding each client, their business and operating environment, so our legal solutions fit their ambitions and protect their interests.</p></div>
+    <div class="practice">
+      <article class="key rv"><span class="n">01 · OUR SPECIALTY</span><h3>Intellectual Property Law &amp; Practice</h3><p>One of the leading firms handling intellectual property rights in Ghana, across the entire spectrum of IP.</p>
+        <div class="chiprow"><span>Patents</span><span>Trademarks</span><span>Copyright</span><span>Geographical indications</span><span>Traditional knowledge</span><span>IP strategy</span></div></article>
+      <article class="rv"><span class="n">02</span><h3>Company &amp; Corporate Law</h3><p>Incorporation, governance, compliance and company secretarial work.</p></article>
+      <article class="rv"><span class="n">03</span><h3>Commercial Contracts</h3><p>Drafting, review and negotiation of the agreements your business runs on.</p></article>
+      <article class="rv"><span class="n">04</span><h3>Mergers &amp; Acquisitions</h3><p>Due diligence, structuring and transaction support.</p></article>
+      <article class="rv"><span class="n">05</span><h3>Investment &amp; Competition Law</h3><p>Investment advice and regulatory guidance for local and foreign investors.</p></article>
+      <article class="rv"><span class="n">06</span><h3>Energy, Oil &amp; Gas, Mining</h3><p>Natural resources law and advisory for the extractive sector.</p></article>
+      <article class="rv"><span class="n">07</span><h3>Land, Property &amp; Recovery</h3><p>Land law, conveyancing, loan recovery and property litigation.</p></article>
+      <article class="rv"><span class="n">08</span><h3>Arbitration &amp; Litigation</h3><p>Civil litigation, arbitration and criminal defence.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="ip" id="ip">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Patents &amp; trademarks</p>
+      <h2>From idea to <em>protected</em> asset.</h2>
+      <p class="sub">As patent and trademark attorneys and agents, we guide inventors, researchers and businesses through every stage.</p>
+      <ol class="steps">
+        <li><div><b>Search &amp; advice</b><span>We check what is already protected and advise on your best route.</span></div></li>
+        <li><div><b>Drafting &amp; filing</b><span>Patent specifications and trademark applications drafted and filed.</span></div></li>
+        <li><div><b>Registration &amp; enforcement</b><span>We follow through to registration and protect your rights against infringement.</span></div></li>
+        <li><div><b>Commercialisation</b><span>Strategy to license, sell or build value from your IP.</span></div></li>
+      </ol>
+      <a class="btn" href="#contact">Protect your idea</a>
+    </div>
+    <div class="rv" style="display:grid;gap:18px">
+      <div class="card"><span class="tagsm">Patent.Assist programme</span><h3>IP consultancy for researchers &amp; SMEs</h3><p>IP policy drafting, compliance with best standards, and strategic guidance on commercialising patented products. Offered at hugely discounted rates for Ghanaian researchers, inventors and SMEs as part of our social responsibility.</p><a class="btn line" href="#contact">Apply for Patent.Assist</a></div>
+      <div class="card"><span class="tagsm">Publication</span><h3>Monetizing Your Creativity &amp; Innovation</h3><p>Our practical guide to turning ideas and inventions into income.</p><a class="btn line" href="#contact">Enquire about the book</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="partner" id="people">
+  <div class="wrap">
+    <div class="portrait rv"><img src="img/ken.webp" alt="Ken Stephen Anku, Managing Partner" width="410" height="410"></div>
+    <div class="rv">
+      <p class="eyebrow">Our people</p>
+      <h2>Ken Stephen Anku</h2>
+      <div class="roles"><span>Managing Partner</span><span>Head of Litigation</span><span>Criminal Law</span><span>Natural Resources Law</span></div>
+      <blockquote>"We believe that each client is unique and must have legal solutions specially crafted to meet their needs."<br><span style="font:500 13px/1.4 Inter,sans-serif;font-style:normal;color:#5c6375">From our firm overview</span></blockquote>
+      <p class="sub">Our team of lawyers brings over 70 years of combined experience, including landmark cases and work with multinational businesses. Partner profiles, including Sarah Norkor Anku, to be added with the firm.</p>
+    </div>
+  </div>
+</section>
+
+<section class="insights" id="insights">
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Insights</p><h2>Thought leadership in <em>IP</em>.</h2></div><p class="sub">Articles, lectures and conference reports from our team. Your full archive can be restored here.</p></div>
+    <div class="posts">
+      <article class="rv"><small>Trademarks</small><h3>Intellectual property for businesses: the duties of a registered trademark owner</h3></article>
+      <article class="rv"><small>Policy</small><h3>Geographical indications: a tool for economic development</h3></article>
+      <article class="rv"><small>Teaching</small><h3>Patent law of Ghana and proposed amendments: Masters in IP, KNUST</h3></article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Contact</p>
+      <h2>Speak with a <em>lawyer</em>.</h2>
+      <p style="color:#c9d3ea;font-size:18px;margin:0">Tell us briefly what you need. We will get back to you to arrange a consultation.</p>
+      <dl>
+        <div><dt>Office</dt><dd>#10 Plateau Street, off Mukose Road<br>(behind Police Training School), Tesano, Accra</dd></div>
+        <div><dt>Telephone</dt><dd><a href="tel:+233302266731">030 226 6731</a> · <a href="tel:+233203020311">020 302 0311</a><br><a href="tel:+233244380163">024 438 0163</a> · <a href="tel:+233273346353">027 334 6353</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@ankuatlaw.com">info@ankuatlaw.com</a><br><a href="mailto:patentassist@ankuatlaw.com">patentassist@ankuatlaw.com</a></dd></div>
+      </dl>
+    </div>
+    <form class="consult rv" id="consult">
+      <h3>Request a consultation</h3>
+      <div class="row2"><label>Full name<input name="name" autocomplete="name" required></label><label>Company (optional)<input name="company" autocomplete="organization"></label></div>
+      <div class="row2"><label>Phone<input name="phone" type="tel" autocomplete="tel" required></label><label>Email<input name="email" type="email" autocomplete="email"></label></div>
+      <label>Area of law<select name="area"><option>Intellectual property (patents / trademarks)</option><option>Patent.Assist programme</option><option>Company &amp; corporate</option><option>Commercial contracts</option><option>Mergers &amp; acquisitions</option><option>Investment &amp; competition</option><option>Energy, oil &amp; gas, mining</option><option>Land, property &amp; recovery</option><option>Arbitration &amp; litigation</option><option>Other</option></select></label>
+      <label>How can we help?<textarea name="msg" rows="4" required placeholder="A short summary of your matter"></textarea></label>
+      <button class="btn" type="submit">Send request by email</button>
+      <p class="fine">Opens your email app with the request ready to send to info@ankuatlaw.com. Please do not include confidential details at this stage.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="img/logo.png" alt="Anku.Anku At-Law" width="900" height="231"><span>© Anku.Anku At-Law · Legal Practitioners and Intellectual Property Consultants · Tesano, Accra</span></div></footer>
+<div class="dock"><a class="btn" href="#contact">Consultation</a><a class="btn line" href="tel:+233302266731">Call</a></div>
+
+<script>
+(() => {
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+  const f = document.getElementById('consult');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const subject = 'Consultation request: ' + f.area.value;
+    const body = 'Name: ' + f.name.value + (f.company.value ? '\nCompany: ' + f.company.value : '') + '\nPhone: ' + f.phone.value + (f.email.value ? '\nEmail: ' + f.email.value : '') + '\nArea: ' + f.area.value + '\n\n' + f.msg.value;
+    location.href = 'mailto:info@ankuatlaw.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+
+</body>
+</html>
